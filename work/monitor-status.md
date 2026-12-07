@@ -73,3 +73,11 @@ BLOCKED. All five Robinhood reads succeeded. Equity, cash and unleveraged buying
 The 100 completed split-adjusted SpaceX sessions from June 12 through November 3 yielded EMA20 147.0481, EMA50 148.3494 and ATR14 7.41389. Prior close 141.31 was below both averages. Price was below the prior 20-session high of 171.31. Through 15:00 ET, eleven completed half-hour bars totaled 52693324 shares versus a matched 20-session mean of 42042962 (1.25x). Fundamentals volume was 108,263,617 near 15:02. Overall relative volume remains unconfirmed across feeds.
 
 The issuer events page supplied no confirmed earnings date. The reviewed SPCX news index showed no new material company development. At the ask the technical stop would be below 119.0222, below the confirmed swing low of 134.50. One share exceeds the USD 70 exposure cap and USD 1.75 initial risk budget. Executable size zero given the read-only mandate and unresolved fractional protective stop.
+
+## 2026-12-07 09:32:08 -05:00
+
+BLOCKED (observation only before 11:30 ET). All five required Robinhood endpoints succeeded: accounts, portfolio, all stock positions, all stock orders, and timestamped SPCX quote. Equity, cash and unleveraged buying power USD 350; no stock positions or orders; no pagination remaining.
+
+Latest observed quote: USD 132.04, premarket trade at 2026-12-07 09:28:27.658655259 ET. Bid/ask 132.00/132.05 timestamped 09:28:28 ET. Official December 4 close 132.01. Regular-session quote was still the December 4 print; current regular-session pricing is not confirmed. No full signal assessment before 11:30; daily indicators, earnings, news and matched intraday volume were not revalidated in this observation-only check. No technical stop or executable position inferred from old November data. Exposure ceiling USD 70 and initial risk ceiling USD 1.75; executable size zero under read-only authority and unresolved fractional protection.
+
+Repository pull --ff-only succeeded using the elevated shell after the default shell stalled. Required policies read; December journal did not yet exist. No missing historical checks reconstructed. No orders placed, modified or cancelled.
