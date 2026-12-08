@@ -153,3 +153,11 @@ BLOCKED for execution; observation only before11:30. Fresh tool discovery and al
 SPCX130.9506 at10:29:13.814913237 ET; bid/ask130.95/131.00 at10:29:13.852735566 ET, approximately1 second old. Official December7 close128.20; +2.15%. Active instrument. Full signal assessment deferred until11:30; updated daily indicators, earnings/news, matched intraday volume and technical stop not evaluated in this observation-only check. No complete setup or volume expansion claimed.
 
 Read-only authority and unresolved fractional protective-stop requirement unchanged. Exposure capUSD70, initial risk capUSD1.75; executable size zero. No material account or actionable signal change. Required policies/monthly journal read after successful pull --ff-only; journal unchanged. No orders placed, changed or cancelled.
+
+## 2026-12-08 10:59:51 ET - broker observation
+
+BLOCKED for execution; before11:30 observation only. All five required Robinhood reads succeeded after fresh discovery. Equity/cash/unleveraged buying power USD350; all stock positions/orders empty, no pagination remaining. SPCX131.80 at10:59:51.23739939 ET; bid/ask131.75/131.79 at10:59:50.766247225 ET. Official December7 close128.20; +2.81%. Active instrument. No existing exposure requiring protection.
+
+Full signal, daily indicators, earnings/news, matched volume and technical-stop evaluation deferred until11:30; no complete setup or volume expansion claimed. Read-only mandate and unresolved fractional protective-stop restriction unchanged. Exposure capUSD70, initial risk capUSD1.75, executable size zero. No orders.
+
+App running-summary call stalled and was terminated before its subsequent shell call ran. Broker observation completed independently; repository pull --ff-only then succeeded and all required policies/current monthly journal were read before this decision was saved. No sync failure or broker failure. No material actionable change; journal unchanged.
