@@ -313,3 +313,11 @@ BLOCKED. All five Robinhood reads succeeded after rediscovery. Equity, cash and 
 Broker profile matches SpaceX Class A SPCX per prior SEC check. 128 split-adjusted completed daily bars from June 12 listing through December 14 only. Close 146.95 above both averages but EMA20 138.171819 below EMA50 140.631443. Day high 149.80, current price back below prior 20-day high 148.8274. Wilder ATR14 7.652123, chase ceiling 150.740431. At ask 148.55 stop below December 7 swing low 126.88, risk above 21.67/share. USD 1.75 risk budget permits at most 0.080756 shares before buffer. USD 70 exposure cap excludes whole shares. No trading authority or fractional protective stop, executable size zero.
 
 Regular volume 53,931,584. No historical match for 12:29, expansion unconfirmed. No confirmed earnings date at https://ir.spacex.com/events/default.aspx . News scan found no verified material change since noon (https://new.streetinsider.com/dr/quote.php?q=SPCX). Journal unchanged.
+
+## 2026-12-15 12:59:20 ET
+
+BLOCKED. All five Robinhood reads verified after rediscovery. Equity, cash and unleveraged buying power USD 350 each. No stock positions or orders, no further pages. SPCX 147.77 at 12:59:14.614 ET, bid/ask 147.76/147.78. No orders placed or changed.
+
+SpaceX broker profile and prior Class A verification match SPCX. 128 completed split-adjusted bars from June 12 listing through December 14. Close 146.95 above both EMAs but EMA20 138.171819 below EMA50 140.631443. Intraday high 149.80, now below prior 20-day high 148.8274. Wilder ATR14 7.652123, chase ceiling 150.740431. At ask 147.78 stop below December 7 swing low 126.88, risk above 20.90/share. USD 1.75 risk allows at most 0.083732 shares before buffer. USD 70 exposure excludes whole shares. No SPCX authority or fractional broker stop, executable size zero.
+
+Through 12:30 ET six completed half-hour bars totaled 30,549,294 vs 27,555,353.4 mean for 20 prior sessions through 12:30 (1.109x). Later regular volume 59,160,446 lacks a matched 12:59 baseline, so current expansion unconfirmed. No next earnings confirmed at https://ir.spacex.com/events/default.aspx . No newly verified material change in news scan, including coverage of the previously recorded merger decision at https://finance.yahoo.com/markets/stocks/articles/spacex-15-week-while-p-121050206.html .
