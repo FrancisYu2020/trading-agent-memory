@@ -345,3 +345,11 @@ BLOCKED. All five Robinhood reads succeeded after rediscovery. Equity, cash and 
 Broker profile matches SpaceX and prior Class A verification. 128 completed split-adjusted sessions from June 12 listing through December 14 only. Close 146.95 above both averages but EMA20 138.171819 below EMA50 140.631443. Day high 149.80, current price below prior 20-day high 148.8274. Wilder ATR14 7.652123, chase ceiling 150.740431. At ask 148.57 stop below December 7 swing low 126.88 implies risk above 21.69/share. USD 1.75 risk permits at most 0.080682 shares before buffer. USD 70 cap excludes whole shares. No SPCX trading authority or fractional broker stop, executable size zero.
 
 Ten completed half-hour bars through 14:30 totaled 38,107,934 vs 36,379,013.75 mean for 20 prior matched sessions (1.048x). Separate regular volume 70,724,633 unreconciled, overall expansion unconfirmed. No next earnings confirmed at https://ir.spacex.com/events/default.aspx . No newly verified material change in news scan including https://septinvesting.com/stocks/SPCX/news .
+
+## 2026-12-15 15:00:51 ET
+
+BLOCKED. All five Robinhood reads succeeded after rediscovery. Equity, cash and unleveraged buying power USD 350 each. No stock positions or orders, no additional pages. SPCX 148.40 at 15:00:45.240 ET, bid/ask 148.40/148.41. No order activity.
+
+Broker profile matches SpaceX and prior Class A verification. 128 completed split-adjusted sessions from June 12 listing through December 14 only. Close 146.95 above both averages but EMA20 138.171819 below EMA50 140.631443. Day high 149.80, current price below prior 20-day high 148.8274. Wilder ATR14 7.652123, chase ceiling 150.740431. At ask 148.41 stop below December 7 swing low 126.88 implies risk above 21.53/share. USD 1.75 risk permits at most 0.081281 shares before buffer. USD 70 cap excludes whole shares. No SPCX trading authority or fractional broker stop, executable size zero.
+
+Eleven completed half-hour bars through 15:00 totaled 40,086,251 vs 38,439,464.85 mean for 20 prior matched sessions (1.043x). Separate regular volume 75,387,740 unreconciled, overall expansion unconfirmed. No next earnings confirmed at https://ir.spacex.com/events/default.aspx . No newly verified material change in news scan including https://septinvesting.com/stocks/SPCX/news .
