@@ -361,3 +361,7 @@ BLOCKED. Scheduled 15:30 observation, actual reads after cutoff. All five Robinh
 SpaceX profile matches prior Class A verification. 128 completed split-adjusted sessions from June 12 listing through December 14 only. Close 146.95 above both averages but EMA20 138.171819 below EMA50 140.631443. The 15:30 half-hour close 148.8528 reclaimed the 20-day high 148.8274, below chase ceiling 150.740431. Wilder ATR14 7.652123. At indicative ask 148.99 stop below December 7 swing low 126.88 implies risk above 22.11/share. USD 1.75 risk permits at most 0.079149 shares before buffer. USD 70 cap excludes whole shares. No SPCX authority or fractional broker stop, executable size zero.
 
 Twelve completed half-hour bars through 15:30 totaled 42,392,046 vs 40,655,873.85 mean for 20 prior matched sessions (1.043x). Separate volume 82,769,389 unreconciled, expansion unconfirmed. No confirmed earnings at https://ir.spacex.com/events/default.aspx . Reuters reported a Syrian Starlink licence via https://www.investing.com/equities/spacex-news . No verified material financial impact.
+
+## 2026-12-16 09:30:16 ET
+
+WATCH. All five Robinhood reads verified after rediscovery. Portfolio value, cash and unleveraged buying power USD 350 each. No stock positions or orders, no further pages or exposure to protect. SPCX 150.215 at 09:30:11.370 ET, bid/ask 150.15/150.29. December 15 official close 149.25 held above that session's prior 20-day high 148.8274. Observation only before 11:30. No current breakout or volume confirmation, no order activity.
