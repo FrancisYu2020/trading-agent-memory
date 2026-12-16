@@ -417,3 +417,11 @@ BLOCKED. All five Robinhood reads succeeded after rediscovery. Equity, cash and 
 SpaceX profile matches prior Class A verification. 129 completed split-adjusted sessions from June 12 listing through December 15 only. Close 149.25 above both averages but EMA20 139.226884 below EMA50 140.969426. Day high 151.00, rebound still below 20-day high 150.38. Wilder ATR14 7.432686, chase ceiling 152.238172. At ask 147.73 stop below December 7 swing low 126.88 implies risk above 20.85/share. USD 1.75 risk permits at most 0.083932 shares before buffer. USD 70 cap excludes whole shares. No SPCX authority or fractional broker stop, executable size zero.
 
 Eight completed half-hour bars through 13:30 totaled 35,632,537 vs 32,519,112.35 mean for 20 prior matched sessions (1.096x). Separate regular volume 70,615,838 unreconciled, overall expansion unconfirmed. No next earnings confirmed at https://ir.spacex.com/events/default.aspx . No newly verified material change in news review including https://www.kiplinger.com/taxes/free-spacex-shares-for-trump-accounts .
+
+## 2026-12-16 14:01:49 ET
+
+BLOCKED. All five Robinhood reads succeeded after rediscovery. Equity, cash and unleveraged buying power USD 350 each. No stock positions or orders, no further pages. SPCX 149.07 at 14:01:45.054 ET, bid/ask 149.06/149.08. No order activity.
+
+SpaceX profile matches prior Class A verification. 129 completed split-adjusted sessions from June 12 listing through December 15 only. Close 149.25 above both averages but EMA20 139.226884 below EMA50 140.969426. Day high 151.00. Price recovered above yesterday's 148.8274 level but remains below today's 20-day trigger 150.38. Wilder ATR14 7.432686, chase ceiling 152.238172. At ask 149.08 stop below December 7 swing low 126.88 implies risk above 22.20/share. USD 1.75 risk permits at most 0.078828 shares before buffer. USD 70 cap excludes whole shares. No SPCX authority or fractional broker stop, executable size zero.
+
+Nine completed half-hour bars through 14:00 totaled 38,452,128 vs 34,726,339.75 mean for 20 prior matched sessions (1.107x). Separate regular volume 75,506,310 unreconciled, overall expansion unconfirmed. No next earnings confirmed at https://ir.spacex.com/events/default.aspx . No newly verified material change in news review including https://www.kiplinger.com/taxes/free-spacex-shares-for-trump-accounts .
