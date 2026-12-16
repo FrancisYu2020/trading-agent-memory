@@ -377,3 +377,11 @@ WATCH. All five Robinhood reads succeeded after rediscovery. Portfolio value, ca
 ## 2026-12-16 10:59:06 ET
 
 WATCH. All five Robinhood reads succeeded after rediscovery. Portfolio value, cash and unleveraged buying power each USD 350. No stock positions or orders, no further pages or exposure requiring protection. SPCX 147.2035 at 10:59:01.393 ET, bid/ask 147.20/147.22, down 1.37% from the December 15 official close of 149.25. Back below yesterday's 148.8274 breakout level intraday. Observation only before 11:30, no entry assessment or order activity.
+
+## 2026-12-16 11:31:16 ET
+
+BLOCKED. All five Robinhood reads succeeded after rediscovery. Equity, cash and unleveraged buying power USD 350 each. No stock positions or orders, no additional pages. SPCX 145.405 at 11:31:10.561 ET, bid/ask 145.39/145.42. No order activity.
+
+SpaceX broker profile matches prior Class A verification. 129 completed split-adjusted sessions from June 12 listing through December 15 only. Close 149.25 above both averages but EMA20 139.226884 below EMA50 140.969426. Day high 151.00 exceeded updated 20-day high 150.38 but price fell below both 150.38 and yesterday's 148.8274 level. Wilder ATR14 7.432686, chase ceiling 152.238172. At ask 145.42 stop below December 7 swing low 126.88 (below two-ATR level 130.554628) implies risk above 18.54/share. USD 1.75 risk permits at most 0.094390 shares before buffer. USD 70 cap excludes whole shares. No SPCX authority or fractional broker stop, executable size zero.
+
+Four completed half-hour bars through 11:30 totaled 24,387,228 vs 22,716,444.35 mean for 20 prior matched sessions (1.074x). Separate regular volume 47,192,241 unreconciled, overall expansion unconfirmed. No confirmed next earnings at https://ir.spacex.com/events/default.aspx . Flight 16 licence reported, launch pending: https://finance.yahoo.com/markets/stocks/articles/spcx-stock-edges-higher-faa-225630039.html .
