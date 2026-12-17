@@ -477,3 +477,11 @@ BLOCKED. All five Robinhood reads verified after rediscovery, seven accounts and
 SPCX 150.41 at 12:30:28.254 ET, bid/ask 150.41/150.42. SpaceX profile matched. 130 completed split-adjusted sessions from June 12 IPO through December 16. Close 147.21 above EMA20 139.9872 and EMA50 141.2142 but EMA20 remains lower. Day high 151.10, current price below prior 20-day high 151.00. Wilder ATR14 7.3783, ceiling 152.8446. Six completed bars through 12:30 totaled 24,875,586 vs prior 20 same-time mean 27,869,161.45 (0.893x), no expansion. Hypothetical stop below December 7 low 126.88, lower than ask less two ATR. Risk above 23.54/share, USD 1.75 permits under 0.07435 shares. USD 70 cap excludes whole shares. No fractional broker stop or trading authority, executable size zero.
 
 Next earnings unconfirmed at https://ir.spacex.com/events/default.aspx and Robinhood through January 15. No new material change verified since noon in Starship or share distribution coverage including https://time.com/article/2026/12/17/top-space-news-of-the-year/
+
+## 2026-12-17 12:59:37 ET
+
+BLOCKED. Five Robinhood reads verified after rediscovery across seven accounts and all stock pages. Monitoring equity, cash and unleveraged buying power USD 350 each, no positions or orders. Separate six SPCX shares at USD 135 average unchanged without visible active stock stop. No order action.
+
+SPCX 150.48 at 12:59:11.529 ET, bid/ask 150.47/150.49. SpaceX profile matched. 130 split-adjusted completed sessions June 12 IPO through December 16. Close 147.21 above EMA20 139.9872 and EMA50 141.2142 but EMA20 remains lower. High 151.10, latest trade below prior 20-day high 151.00. Wilder ATR14 7.3783, ceiling 152.8446. Six completed bars through 12:30 totaled 24,875,586 vs prior 20 same-time mean 27,869,161.45 (0.893x). No matched 12:59 volume, current expansion unconfirmed. Hypothetical stop below December 7 low 126.88, lower than ask less two ATR. Risk above 23.61/share, USD 1.75 permits under 0.07413 shares. USD 70 excludes whole shares. No fractional broker stop or trading authority, executable size zero.
+
+Next earnings unconfirmed at https://ir.spacex.com/events/default.aspx and Robinhood through January 15. No new material change verified since 12:30 in Starship and corporate news including https://time.com/article/2026/12/17/top-space-news-of-the-year/
