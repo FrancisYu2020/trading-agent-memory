@@ -453,3 +453,11 @@ WATCH. Repeat heartbeat in the 10:30 window. All five Robinhood reads succeeded 
 ## 2026-12-17 11:03:09 ET
 
 WATCH. All five Robinhood reads succeeded after rediscovery. Portfolio value, cash and unleveraged buying power each USD 350. No stock positions or orders, no further pages or exposure requiring protection. SPCX 149.83 as of 11:02:42.390 ET, bid/ask 149.82/149.85, up 1.78% from the December 16 official close of 147.21. Observation only before 11:30. No entry assessment or order activity.
+
+## 2026-12-17 11:30:27 ET
+
+BLOCKED. All five Robinhood reads verified after rediscovery. All accounts and stock order pages checked. USD 350 monitoring portfolio remains entirely cash with USD 350 unleveraged buying power and no positions or orders. Separate margin account holds six SPCX shares at USD 135 average, no active stock stop visible. Historical June purchase, outside mandate. No orders placed or changed.
+
+SPCX 150.26 at 11:30:02.340 ET, bid/ask 150.24/150.25. SpaceX profile verified, 130 completed split-adjusted daily bars June 12 IPO through December 16 only. Close 147.21 above EMA20 139.9872 and EMA50 141.2142, averages still inverted. High 151.10 briefly exceeded prior 20-day high 151.00, now below. Wilder ATR14 7.3783, ceiling 152.8446. Four bars through 11:30 totaled 20,683,397 vs prior 20 same-time mean 22,665,660.8 (0.913x), no expansion. Hypothetical ask stop below Dec 7 swing low 126.88, lower than 135.49 ATR level. Risk above 23.37/share, USD 1.75 permits under 0.07489 shares. USD 70 cap excludes whole shares. No fractional broker stop or trading authority. Executable size zero.
+
+No confirmed next earnings on https://ir.spacex.com/events/default.aspx or Robinhood through Jan 15. No new material catalyst verified in Starship coverage including https://time.com/article/2026/12/17/top-space-news-of-the-year/
