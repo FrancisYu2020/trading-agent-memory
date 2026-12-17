@@ -503,3 +503,13 @@ SPCX 150.97 at 14:01:22.153 ET, bid/ask 150.96/150.98. High 151.80 and 14:00 bar
 SpaceX profile matched. 130 completed split-adjusted sessions June 12 IPO through December 16. Close 147.21 above EMA20 139.9872 and EMA50 141.2142 but EMA20 remains lower. Wilder ATR14 7.3783, ceiling 152.8446. Hypothetical stop below December 7 low 126.88, lower than ask less two ATR. Risk above 24.10/share, USD 1.75 permits under 0.07262 shares. USD 70 excludes whole shares. No fractional broker stop or trading authority, executable size zero.
 
 Next earnings unconfirmed at https://ir.spacex.com/events/default.aspx and Robinhood through January 15. No new material change verified since 13:29 in Starship and corporate news including https://time.com/article/2026/12/17/top-space-news-of-the-year/
+
+## 2026-12-17 14:29:25 ET
+
+BLOCKED. All five Robinhood reads verified after rediscovery across seven accounts and all stock pages. Monitoring equity, cash and unleveraged buying power USD 350 each, no positions or orders. Separate six SPCX shares at USD 135 average unchanged without visible active stock stop. No order action.
+
+SPCX 151.20 at 14:28:59.388 ET, bid/ask 151.18/151.21. Back above prior 20-day high 151.00 after 14:00 bar closed at 151.09 and last check dipped to 150.97. High 151.80. Nine completed bars through 14:00 totaled 32,284,114 vs 35,113,031.75 for 20 prior matched sessions (0.919x). No matched 14:29 volume, expansion unconfirmed.
+
+SpaceX profile matched. 130 completed split-adjusted sessions June 12 IPO through December 16. Close 147.21 above EMA20 139.9872 and EMA50 141.2142 but EMA20 remains lower. Wilder ATR14 7.3783, ceiling 152.8446. Hypothetical stop below December 7 low 126.88, lower than ask less two ATR. Risk above 24.33/share, USD 1.75 permits under 0.07193 shares. USD 70 excludes whole shares. No fractional broker stop or trading authority, executable size zero.
+
+Next earnings unconfirmed at https://ir.spacex.com/events/default.aspx and Robinhood through January 15. No new material corporate or Starship news verified since 14:01 including https://time.com/article/2026/12/17/top-space-news-of-the-year/
