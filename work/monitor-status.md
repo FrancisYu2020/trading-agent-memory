@@ -461,3 +461,11 @@ BLOCKED. All five Robinhood reads verified after rediscovery. All accounts and s
 SPCX 150.26 at 11:30:02.340 ET, bid/ask 150.24/150.25. SpaceX profile verified, 130 completed split-adjusted daily bars June 12 IPO through December 16 only. Close 147.21 above EMA20 139.9872 and EMA50 141.2142, averages still inverted. High 151.10 briefly exceeded prior 20-day high 151.00, now below. Wilder ATR14 7.3783, ceiling 152.8446. Four bars through 11:30 totaled 20,683,397 vs prior 20 same-time mean 22,665,660.8 (0.913x), no expansion. Hypothetical ask stop below Dec 7 swing low 126.88, lower than 135.49 ATR level. Risk above 23.37/share, USD 1.75 permits under 0.07489 shares. USD 70 cap excludes whole shares. No fractional broker stop or trading authority. Executable size zero.
 
 No confirmed next earnings on https://ir.spacex.com/events/default.aspx or Robinhood through Jan 15. No new material catalyst verified in Starship coverage including https://time.com/article/2026/12/17/top-space-news-of-the-year/
+
+## 2026-12-17 12:01:38 ET
+
+BLOCKED. Five Robinhood reads verified after rediscovery across seven accounts, all stock pages checked. USD 350 monitoring portfolio entirely cash, unleveraged buying power USD 350, no positions or orders. Separate six SPCX shares at USD 135 average unchanged, no active stock stop visible. No order action.
+
+SPCX 150.0048 at 12:01:12.263 ET, bid/ask 150.00/150.03. SpaceX profile verified. 130 completed split-adjusted sessions June 12 IPO through December 16. Close 147.21 above EMA20 139.9872 and EMA50 141.2142 but averages inverted. High 151.10, still below 151.00 trigger at check. ATR14 7.3783, ceiling 152.8446. Five completed bars through noon 23,103,766 vs prior 20 same-time mean 25,227,683.5 (0.916x). No expansion confirmed. Hypothetical stop below December 7 low 126.88, lower than ask less two ATR. Risk above 23.15 per share, USD 1.75 allows under 0.0756 shares. USD 70 excludes whole shares. No fractional broker stop or authority, executable size zero.
+
+Earnings still unconfirmed at https://ir.spacex.com/events/default.aspx and Robinhood through January 15. No new material development verified since 11:30 in Starship and corporate coverage including https://time.com/article/2026/12/17/top-space-news-of-the-year/
