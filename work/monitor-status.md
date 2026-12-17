@@ -441,3 +441,7 @@ BLOCKED. All five Robinhood reads verified after rediscovery. Equity, cash and u
 SpaceX profile matches prior Class A verification. 129 completed split-adjusted sessions from June 12 listing through December 15 only. Close 149.25 above both averages but EMA20 139.226884 below EMA50 140.969426. Day high 151.00, price below 20-day trigger 150.38. Wilder ATR14 7.432686, chase ceiling 152.238172. At ask 147.67 stop below December 7 swing low 126.88 implies risk above 20.79/share. USD 1.75 risk permits at most 0.084175 shares before buffer. USD 70 cap excludes whole shares. No SPCX authority or fractional broker stop, executable size zero.
 
 Ten completed half-hour bars through 14:30 totaled 40,801,441 vs 36,803,969.6 mean for 20 prior matched sessions (1.109x). Regular volume 84,378,598 lacks a matched 14:59 baseline, current expansion unconfirmed. No confirmed next earnings at https://ir.spacex.com/events/default.aspx . No newly verified material change in coverage of Flight 16 and share distribution at https://finance.yahoo.com/markets/stocks/articles/spacex-starship-flight-16-targets-040858363.html .
+
+## 2026-12-17 10:30:00 ET
+
+WATCH. All five Robinhood reads succeeded after rediscovery. Portfolio value, cash and unleveraged buying power each USD 350. No stock positions or orders, no further pages or exposure requiring protection. SPCX 149.845 as of 10:29:34.763 ET, bid/ask 149.83/149.86, up 1.79% from the December 16 official close of 147.21. Observation only before 11:30. No entry assessment or order activity.
