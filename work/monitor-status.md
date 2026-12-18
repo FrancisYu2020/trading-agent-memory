@@ -523,3 +523,9 @@ SPCX 151.575 at 15:31:53.225 ET, bid/ask 151.58/151.59. Still above 20-day high 
 SpaceX profile matched. 130 completed split-adjusted sessions June 12 IPO through December 16. Close 147.21 above EMA20 139.9872 and EMA50 141.2142 but EMA20 remains lower. Wilder ATR14 7.3783, ceiling 152.8446. Hypothetical stop below December 7 low 126.88, lower than ask less two ATR. Risk above 24.71/share, USD 1.75 permits under 0.07083 shares. USD 70 excludes whole shares. No fractional broker stop or trading authority, executable size zero.
 
 Next earnings unconfirmed at https://ir.spacex.com/events/default.aspx and Robinhood through January 15. No new material corporate or Starship news verified since 14:29 including https://time.com/article/2026/12/17/top-space-news-of-the-year/
+
+## 2026-12-18 09:30:06 ET
+
+WATCH. All five Robinhood reads verified after rediscovery across seven accounts and all stock pages. Monitoring equity, cash and unleveraged buying power USD 350 each, no positions or orders. Separate six SPCX shares at USD 135 average unchanged, no visible active protective stock order or new fill. No order action.
+
+SPCX 151.28 at 09:30:05.532 ET, bid/ask 151.17/151.40. Official December 17 close 152.41 confirmed a close above yesterday's 151.00 trigger. That level applies to yesterday only. Observation before 11:30, no entry assessment.
