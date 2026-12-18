@@ -557,3 +557,13 @@ SPCX 151.115 at 11:30:04.580 ET, bid/ask 151.11/151.12. Opening high 153.30 abov
 SpaceX profile matched. 131 completed split-adjusted sessions June 12 IPO through December 17. Close 152.41 above EMA20 141.1703 and EMA50 141.6532 but EMA20 remains lower. Wilder ATR14 7.3513, ceiling 154.5478. Hypothetical stop below December 7 low 126.88, lower than ask less two ATR. Risk above 24.24/share, USD 1.75 permits under 0.07220 shares. USD 70 excludes whole shares. No fractional broker stop or trading authority, executable size zero.
 
 Next earnings unconfirmed at https://ir.spacex.com/events/default.aspx and Robinhood through January 16. Flight 16 remains a tentative December 20 event per https://spacepolicyonline.com/events/spacex-starship-ift-16-dec-20-2026-starbase-tx-window-opens-400-pm-et/
+
+## 2026-12-18 14:30:29 ET
+
+BLOCKED. No checks recorded from 12:00 through 14:00. All five Robinhood reads verified now after rediscovery across seven accounts and all stock pages. Monitoring equity, cash and unleveraged buying power USD 350 each, no positions or orders. Separate six SPCX shares at USD 135 average unchanged, no active protective stock order visible. No order action.
+
+SPCX 151.095 at 14:30:27.762 ET, bid/ask 151.07/151.11. Session high 153.30 but all six half-hour closes since 11:30 below prior 20-day high 152.71. Ten bars through 14:30 totaled 34,430,439 vs 36,972,346.3 for 20 prior matched sessions (0.931x). No expansion.
+
+SpaceX profile matched. 131 completed split-adjusted sessions June 12 IPO through December 17. Close 152.41 above EMA20 141.1703 and EMA50 141.6532 but EMA20 remains lower. Wilder ATR14 7.3513, ceiling 154.5478. Hypothetical stop below December 7 low 126.88, lower than ask less two ATR. Risk above 24.23/share, USD 1.75 permits under 0.07223 shares. USD 70 excludes whole shares. No fractional broker stop or trading authority, executable size zero.
+
+Next earnings unconfirmed at https://ir.spacex.com/events/default.aspx and Robinhood through January 16. No new material change verified since 11:30. Flight 16 remains tentative for December 20 per https://spacepolicyonline.com/events/spacex-starship-ift-16-dec-20-2026-starbase-tx-window-opens-400-pm-et/
