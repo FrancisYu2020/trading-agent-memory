@@ -547,3 +547,13 @@ SPCX 149.675 at 10:32:39.021 ET, bid/ask 149.65/149.69, down 1.79% from the offi
 WATCH. All five Robinhood reads verified after rediscovery across seven accounts and all stock pages. Monitoring equity, cash and unleveraged buying power USD 350 each, no positions or orders. Separate six SPCX shares at USD 135 average unchanged, no visible active protective stock order or new fill. No order action.
 
 SPCX 150.34 at 10:59:08.841 ET, bid/ask 150.31/150.34, down 1.36% from the official December 17 close of 152.41. Still below yesterday's 151.00 breakout level. Observation only before 11:30.
+
+## 2026-12-18 11:30:05 ET
+
+BLOCKED. All five Robinhood reads verified after rediscovery across seven accounts and all stock pages. Monitoring equity, cash and unleveraged buying power USD 350 each, no positions or orders. Separate six SPCX shares at USD 135 average unchanged, no active protective stock order visible. No order action.
+
+SPCX 151.115 at 11:30:04.580 ET, bid/ask 151.11/151.12. Opening high 153.30 above prior 20-day high 152.71, then 148.48 low and 11:30 bar close 151.14 below trigger. Four bars through 11:30 totaled 19,843,069 vs 22,449,267.35 for 20 prior matched sessions (0.884x). No expansion.
+
+SpaceX profile matched. 131 completed split-adjusted sessions June 12 IPO through December 17. Close 152.41 above EMA20 141.1703 and EMA50 141.6532 but EMA20 remains lower. Wilder ATR14 7.3513, ceiling 154.5478. Hypothetical stop below December 7 low 126.88, lower than ask less two ATR. Risk above 24.24/share, USD 1.75 permits under 0.07220 shares. USD 70 excludes whole shares. No fractional broker stop or trading authority, executable size zero.
+
+Next earnings unconfirmed at https://ir.spacex.com/events/default.aspx and Robinhood through January 16. Flight 16 remains a tentative December 20 event per https://spacepolicyonline.com/events/spacex-starship-ift-16-dec-20-2026-starbase-tx-window-opens-400-pm-et/
