@@ -611,3 +611,13 @@ SPCX 152.025 at 10:31:07.666 ET, bid/ask 152.01/152.05, below Friday's 154.00 of
 WATCH. All five Robinhood reads verified after rediscovery across seven accounts and all stock pages. Monitoring equity, cash and unleveraged buying power USD 350 each, no positions or orders. Separate six SPCX shares at USD 135 average unchanged without visible active stock stop. No new fills or order action.
 
 SPCX 151.5404 at 11:00:13.438 ET, bid/ask 151.53/151.55. Still below Friday's 154.00 official close and 152.71 breakout level. Observation only before 11:30.
+
+## 2026-12-21 11:32:35 ET
+
+BLOCKED. All five Robinhood reads verified after rediscovery across seven accounts and all stock pages. Monitoring equity, cash and unleveraged buying power USD 350 each, no positions or orders. Separate six SPCX shares at USD 135 average unchanged without visible active stock stop. No new fills or order action.
+
+SPCX 151.75 at 11:32:34.135 ET, bid/ask 151.74/151.76. High 156.76 below prior 20-day high 156.97. Back below Friday's 152.71 trigger intraday. Four bars through 11:30 totaled 18,231,837 vs 22,065,297.6 for 20 prior matched sessions (0.826x). No expansion.
+
+SpaceX profile matched. 132 completed split-adjusted sessions June 12 IPO through December 18. Close 154.00 above EMA20 142.3922, newly above EMA50 142.1374. Wilder ATR14 7.4326, ceiling 158.8282. Hypothetical stop below December 7 low 126.88, lower than ask less two ATR. Risk above 24.88/share, USD 1.75 permits under 0.07034 shares. USD 70 excludes whole shares. No fractional broker stop or trading authority, executable size zero.
+
+Next earnings unconfirmed at https://ir.spacex.com/events/default.aspx and Robinhood through January 19. AP reports fuel leak halted Sunday's Flight 16 countdown https://apnews.com/article/f585cfb6b1850622b7a9dac5c770d985
