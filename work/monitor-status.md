@@ -661,3 +661,13 @@ SPCX 151.77 at 13:31:37.274 ET, bid/ask 151.77/151.80. High 156.76 below prior 2
 SpaceX profile matched. 132 completed split-adjusted sessions June 12 IPO through December 18. Close 154.00 above EMA20 142.3922 and EMA50 142.1374. Wilder ATR14 7.4326, ceiling 158.8282. Hypothetical stop below December 7 low 126.88, lower than ask less two ATR. Risk above 24.92/share, USD 1.75 permits under 0.07023 shares. USD 70 excludes whole shares. No fractional broker stop or trading authority, executable size zero.
 
 Next earnings unconfirmed at https://ir.spacex.com/events/default.aspx and Robinhood through January 19. No new material development verified since the reported Flight 16 countdown halt https://apnews.com/article/f585cfb6b1850622b7a9dac5c770d985
+
+## 2026-12-21 14:00:38 ET
+
+BLOCKED. All five Robinhood reads verified after rediscovery across seven accounts and all stock pages. Monitoring equity, cash and unleveraged buying power USD 350 each, no positions or orders. Separate six SPCX shares at USD 135 average unchanged without visible active stock stop. No new fills or order action.
+
+SPCX 152.03 at 14:00:36.513 ET, bid/ask 152.02/152.05. High 156.76 below prior 20-day high 156.97. Nine bars through 14:00 totaled 27,548,916 vs 34,708,554.45 for 20 prior matched sessions (0.794x). No expansion.
+
+SpaceX profile matched. 132 completed split-adjusted sessions June 12 IPO through December 18. Close 154.00 above EMA20 142.3922 and EMA50 142.1374. Wilder ATR14 7.4326, ceiling 158.8282. Hypothetical stop below December 7 low 126.88, lower than ask less two ATR. Risk above 25.17/share, USD 1.75 permits under 0.06953 shares. USD 70 excludes whole shares. No fractional broker stop or trading authority, executable size zero.
+
+Next earnings unconfirmed at https://ir.spacex.com/events/default.aspx and Robinhood through January 19. No new material development verified since the reported Flight 16 countdown halt https://apnews.com/article/f585cfb6b1850622b7a9dac5c770d985
