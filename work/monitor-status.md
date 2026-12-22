@@ -795,3 +795,14 @@ SPCX 150.3743 at 14:31:43.788 ET, bid/ask 150.35/150.38. High 152.60 below prior
 SpaceX profile matched. 133 completed split-adjusted sessions June 12 IPO through December 21. Close 151.77 above EMA20 143.2853 and EMA50 142.5151. Wilder ATR14 7.3253, ceiling 158.8013. Hypothetical stop below December 7 low 126.88, lower than ask less two ATR. Risk above 23.50/share, USD 1.75 permits under 0.07447 shares. USD 70 excludes whole shares. No fractional broker stop or trading authority, executable size zero.
 
 Next earnings unconfirmed at https://ir.spacex.com/events/default.aspx and Robinhood through January 20. No new material Flight 16 update verified since booster recovery. Upper stage recovery unconfirmed per https://apnews.com/article/74ddebe477905fd61b3e78effe7e0a41
+
+## 2026-12-22 15:00:00 ET
+
+BLOCKED. All five Robinhood reads verified after rediscovery across seven accounts including all stock pages. Monitoring equity, cash and unleveraged buying power USD 350 each, no positions or orders. Separate six SPCX shares at USD 135 average unchanged without visible active stock stop. No new fills or order action.
+
+SPCX 149.7399 at 14:59:58.757 ET, bid/ask 149.72/149.74. High 152.60 below prior 20-day high 156.97. Eleven bars through 15:00 totaled 30,004,112 vs 37,970,422.6 for 20 prior matched sessions (0.790x). No expansion.
+
+SpaceX profile matched. 133 completed split-adjusted sessions June 12 IPO through December 21. Close 151.77 above EMA20 143.2853 and EMA50 142.5151. Wilder ATR14 7.3253, ceiling 158.8013. Hypothetical stop below December 7 low 126.88, lower than ask less two ATR. Risk above 22.86/share, USD 1.75 permits under 0.07656 shares. USD 70 excludes whole shares. No fractional broker stop or trading authority, executable size zero.
+
+Next earnings unconfirmed at https://ir.spacex.com/events/default.aspx and Robinhood through January 20.
+Flight 16 upper stage recovered after booster recovery, first double catch confirmed by AP https://apnews.com/article/40de4c4b968b6d17f1c874b0c1ea680d . SPCX 149.7399 below 156.97 trigger. Matched volume 0.790x. BLOCKED, exposure unchanged, no order action.
