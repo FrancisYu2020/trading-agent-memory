@@ -755,3 +755,13 @@ SPCX 147.80 at 12:31:06.678 ET, bid/ask 147.80/147.82. High 152.60 below prior 2
 SpaceX profile matched. 133 completed split-adjusted sessions June 12 IPO through December 21. Close 151.77 above EMA20 143.2853 and EMA50 142.5151. Wilder ATR14 7.3253, ceiling 158.8013. Hypothetical stop below December 7 low 126.88, lower than ask less two ATR. Risk above 20.94/share, USD 1.75 permits under 0.08358 shares. USD 70 excludes whole shares. No fractional broker stop or trading authority, executable size zero.
 
 Next earnings unconfirmed at https://ir.spacex.com/events/default.aspx and Robinhood through January 20. No new material Flight 16 update verified since booster recovery. Upper stage recovery unconfirmed per https://apnews.com/article/74ddebe477905fd61b3e78effe7e0a41
+
+## 2026-12-22 12:58:40 ET
+
+BLOCKED. All five Robinhood reads verified after rediscovery across seven accounts and all stock pages. Monitoring equity, cash and unleveraged buying power USD 350 each, no positions or orders. Separate six SPCX shares at USD 135 average unchanged without visible active stock stop. No new fills or order action.
+
+SPCX 148.575 at 12:58:39.498 ET, bid/ask 148.55/148.57. High 152.60 below prior 20-day high 156.97. Six bars through 12:30 totaled 18,385,692 vs 26,315,369.95 for 20 prior matched sessions (0.699x). No matched 12:58 data, current expansion unconfirmed.
+
+SpaceX profile matched. 133 completed split-adjusted sessions June 12 IPO through December 21. Close 151.77 above EMA20 143.2853 and EMA50 142.5151. Wilder ATR14 7.3253, ceiling 158.8013. Hypothetical stop below December 7 low 126.88, lower than ask less two ATR. Risk above 21.69/share, USD 1.75 permits under 0.08069 shares. USD 70 excludes whole shares. No fractional broker stop or trading authority, executable size zero.
+
+Next earnings unconfirmed at https://ir.spacex.com/events/default.aspx and Robinhood through January 20. No new material Flight 16 update verified since booster recovery. Upper stage recovery unconfirmed per https://apnews.com/article/74ddebe477905fd61b3e78effe7e0a41
