@@ -765,3 +765,13 @@ SPCX 148.575 at 12:58:39.498 ET, bid/ask 148.55/148.57. High 152.60 below prior 
 SpaceX profile matched. 133 completed split-adjusted sessions June 12 IPO through December 21. Close 151.77 above EMA20 143.2853 and EMA50 142.5151. Wilder ATR14 7.3253, ceiling 158.8013. Hypothetical stop below December 7 low 126.88, lower than ask less two ATR. Risk above 21.69/share, USD 1.75 permits under 0.08069 shares. USD 70 excludes whole shares. No fractional broker stop or trading authority, executable size zero.
 
 Next earnings unconfirmed at https://ir.spacex.com/events/default.aspx and Robinhood through January 20. No new material Flight 16 update verified since booster recovery. Upper stage recovery unconfirmed per https://apnews.com/article/74ddebe477905fd61b3e78effe7e0a41
+
+## 2026-12-22 13:31:19 ET
+
+BLOCKED. All five Robinhood reads verified after rediscovery across seven accounts and all stock pages. Monitoring equity, cash and unleveraged buying power USD 350 each, no positions or orders. Separate six SPCX shares at USD 135 average unchanged without visible active stock stop. No new fills or order action.
+
+SPCX 149.475 at 13:31:16.478 ET, bid/ask 149.47/149.48. High 152.60 below prior 20-day high 156.97. Eight bars through 13:30 totaled 21,628,797 vs 31,458,378.5 for 20 prior matched sessions (0.688x). No expansion.
+
+SpaceX profile matched. 133 completed split-adjusted sessions June 12 IPO through December 21. Close 151.77 above EMA20 143.2853 and EMA50 142.5151. Wilder ATR14 7.3253, ceiling 158.8013. Hypothetical stop below December 7 low 126.88, lower than ask less two ATR. Risk above 22.60/share, USD 1.75 permits under 0.07744 shares. USD 70 excludes whole shares. No fractional broker stop or trading authority, executable size zero.
+
+Next earnings unconfirmed at https://ir.spacex.com/events/default.aspx and Robinhood through January 20. No new material Flight 16 update verified since booster recovery. Upper stage recovery unconfirmed per https://apnews.com/article/74ddebe477905fd61b3e78effe7e0a41
