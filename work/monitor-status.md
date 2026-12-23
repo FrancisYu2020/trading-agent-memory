@@ -894,3 +894,13 @@ SpaceX verified, 134 completed split-adjusted sessions from June 12 IPO through 
 
 Next earnings unconfirmed via Robinhood through January 21 and https://ir.spacex.com/events/default.aspx . No material news change since Flight 16 double catch https://apnews.com/article/40de4c4b968b6d17f1c874b0c1ea680d . No order action.
 All five Robinhood reads verified after rediscovery across seven accounts including all stock pages. Monitoring equity, cash and unleveraged buying power USD 350 each, no positions or orders. Separate six SPCX shares at USD 135 average unchanged without visible active stock stop. No new fills.
+
+## 2026-12-23 15:02:13 ET
+
+BLOCKED. All five Robinhood reads verified after rediscovery across seven accounts and all stock pages. Monitoring equity, cash and unleveraged buying power USD 350 each, no positions or orders. Separate six SPCX shares at USD 135 average unchanged without visible active stock stop. No new fills or order action.
+
+SPCX 155.32 at 15:02:09.456 ET, bid/ask 155.31/155.33. Still below prior 20-day high 156.97 after reaching 159.89. Through 15:00 volume 48,184,282 vs 37,082,805.7 mean across 20 matched sessions (1.299x).
+
+SpaceX verified, 134 completed split-adjusted sessions from June 12 IPO through December 22. Close 150.35 above EMA20 143.9581 and EMA50 142.8224. Wilder ATR14 7.2056, ceiling 158.7714. Hypothetical stop below December 7 low 126.88, lower than ask minus two ATR (140.92). Risk exceeds USD 28.45/share. USD 1.75 permits under 0.06152 shares. USD 70 excludes whole shares. No fractional broker stop or trading authority. Executable size zero.
+
+Next earnings unconfirmed via Robinhood through January 21 and https://ir.spacex.com/events/default.aspx . No material news change since Flight 16 double catch https://apnews.com/article/40de4c4b968b6d17f1c874b0c1ea680d
