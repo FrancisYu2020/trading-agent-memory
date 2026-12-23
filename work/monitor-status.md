@@ -827,3 +827,12 @@ All five Robinhood reads verified after rediscovery across seven accounts includ
 WATCH. SPCX 158.145 at 11:00:51.594 ET, bid/ask 158.11/158.15. Still above prior 20-session high 156.97. Through 11:00 volume 27,996,250 vs 18,126,886.3 mean for 20 prior matched sessions (1.544x). Observation only until 11:30. No SPCX trading authority or fractional broker stop.
 
 All five Robinhood reads verified after rediscovery across seven accounts including all stock pages. Monitoring equity, cash and unleveraged buying power USD 350 each, no positions or orders. Separate six SPCX shares at USD 135 average unchanged without visible active stock stop. No new fills or order action.
+
+## 2026-12-23 11:32:51 ET - Breakout beyond chase ceiling
+
+BLOCKED. SPCX 158.88 at 11:32:47.311 ET, bid/ask 158.88/158.89. Above prior 20-day high 156.97 and chase ceiling 158.7714. Four completed bars through 11:30 totaled 31,141,570 vs 21,178,181.75 mean for 20 matched sessions (1.470x).
+
+SpaceX issuer verified, 134 split-adjusted completed daily bars June 12 IPO through December 22. Close 150.35 above EMA20 143.9581 and EMA50 142.8224. Wilder ATR14 7.2056. Hypothetical stop below December 7 swing low 126.88, lower than ask minus two ATR (144.48). Risk exceeds USD 32.01/share. USD 1.75 risk allows less than 0.054671 shares, USD 70 exposure excludes whole shares. No fractional broker stop or SPCX trading authority. Executable size zero.
+
+Next earnings unconfirmed via Robinhood through January 21 and https://ir.spacex.com/events/default.aspx . Reviewed Flight 16 double catch https://apnews.com/article/40de4c4b968b6d17f1c874b0c1ea680d . No order action.
+All five Robinhood reads verified after rediscovery across seven accounts including all stock pages. Monitoring equity, cash and unleveraged buying power USD 350 each, no positions or orders. Separate six SPCX shares at USD 135 average unchanged without visible active stock stop. No new fills.
