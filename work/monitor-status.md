@@ -968,3 +968,13 @@ SPCX 155.71 at 12:31:11.790 ET, bid/ask 155.70/155.72. High 157.20 below prior 2
 SpaceX verified, 135 completed split-adjusted sessions from June 12 IPO through December 23. Close 154.91 above EMA20 145.0012 and EMA50 143.2964. Wilder ATR14 7.3731, ceiling 161.7433. Hypothetical stop below December 7 low 126.88, lower than ask minus two ATR (140.97). Risk exceeds USD 28.84/share. USD 1.75 permits under 0.06068 shares. USD 70 excludes whole shares. No fractional broker stop or trading authority. Executable size zero.
 
 Next earnings unconfirmed via Robinhood through January 22 and https://ir.spacex.com/events/default.aspx . No material update since Starlink contract report https://apnews.com/article/5a5add1d3a101667fc9902d5eb0c78d6 . Early close 13:00 ET.
+
+## 2026-12-24 12:59:19 ET
+
+BLOCKED. All five Robinhood reads verified after rediscovery across seven accounts and all stock pages. Monitoring equity, cash and unleveraged buying power USD 350 each, no positions or orders. Separate six SPCX shares at USD 135 average unchanged without visible active stock stop. No new fills or order action.
+
+SPCX 155.055 at 12:59:16.207 ET before 13:00 early close, bid/ask 155.06/155.07. High 157.20 below prior 20-day high 159.90. Through 12:30 volume 18,935,848 vs 25,883,814.45 mean across 20 matched sessions (0.732x). No matched 12:59 volume, so current expansion unconfirmed.
+
+SpaceX verified, 135 completed split-adjusted sessions from June 12 IPO through December 23. Close 154.91 above EMA20 145.0012 and EMA50 143.2964. Wilder ATR14 7.3731, ceiling 161.7433. Hypothetical stop below December 7 low 126.88, lower than ask minus two ATR (140.32). Risk exceeds USD 28.19/share. USD 1.75 permits under 0.06208 shares. USD 70 excludes whole shares. No fractional broker stop or trading authority. Executable size zero.
+
+Next earnings unconfirmed via Robinhood through January 22 and https://ir.spacex.com/events/default.aspx . No material update since Starlink contract report https://apnews.com/article/5a5add1d3a101667fc9902d5eb0c78d6 .
