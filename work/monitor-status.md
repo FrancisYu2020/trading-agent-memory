@@ -919,3 +919,9 @@ Next earnings unconfirmed via Robinhood through January 21 and https://ir.spacex
 
 BLOCKED. Robinhood confirmed December 23 official close 154.91 below that session's 156.97 breakout level after a high of 159.89. SPCX 155.85 at 09:30:35.167 ET, bid/ask 155.77/155.91. Observation only before 11:30. No matched opening volume yet. No SPCX trading authority or fractional broker stop. No order action.
 All five Robinhood reads verified after rediscovery across seven accounts including all stock pages. Monitoring equity, cash and unleveraged buying power USD 350 each, no positions or orders. Separate six SPCX shares at USD 135 average unchanged without visible active stock stop. No new fills. Early close 13:00 ET per https://www.nasdaq.com/market-activity/stock-market-holiday-schedule?year=2026
+
+## 2026-12-24 10:02:13 ET
+
+BLOCKED. Robinhood verified after rediscovery through accounts, portfolios, all stock position and order pages across seven accounts and SPCX quote. Last 156.61 at 10:02:09.848 ET, bid/ask 156.60/156.62. Below yesterday's high 159.89. First half hour through 10:00 totaled 6,350,156 shares vs 9,576,272 mean for 20 preceding opening half hours (0.663x).
+
+Monitoring equity, cash and unleveraged buying power USD 350 each, no positions or orders. Separate six SPCX shares at USD 135 average unchanged without visible active stock stop. No new fills or order action. Observation only before 11:30. No SPCX trading authority or fractional broker stop. Early close 13:00 ET.
