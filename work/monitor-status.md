@@ -937,3 +937,14 @@ Monitoring equity, cash and unleveraged buying power USD 350 each, no positions 
 BLOCKED. Robinhood verified after rediscovery through accounts, portfolios, all stock position and order pages across seven accounts and SPCX quote. Last 156.2964 at 11:02:07.451 ET, bid/ask 156.29/156.30. Below yesterday's high 159.89. Through 11:00 volume totaled 12,890,811 shares vs 18,385,713.05 mean for the first 90 minutes of 20 preceding sessions (0.701x).
 
 Monitoring equity, cash and unleveraged buying power USD 350 each, no positions or orders. Separate six SPCX shares at USD 135 average unchanged without visible active stock stop. No new fills or order action. Observation only before 11:30. No SPCX trading authority or fractional broker stop. Early close 13:00 ET.
+
+## 2026-12-24 11:32:25 ET
+
+BLOCKED. All five Robinhood reads verified after rediscovery across seven accounts and all stock pages. Monitoring equity, cash and unleveraged buying power USD 350 each, no positions or orders. Separate six SPCX shares at USD 135 average unchanged without visible active stock stop. No new fills or order action.
+
+SPCX 156.1746 at 11:32:21.783 ET, bid/ask 156.16/156.20. High 157.20 below prior 20-day high 159.90 using completed daily bars. Through 11:30 volume 14,899,596 vs 21,405,989.65 mean across 20 matched sessions (0.696x).
+
+SpaceX verified, 135 completed split-adjusted sessions from June 12 IPO through December 23. Close 154.91 above EMA20 145.0012 and EMA50 143.2964. Wilder ATR14 7.3731, ceiling 161.7433. Hypothetical stop below December 7 low 126.88, lower than ask minus two ATR (141.45). Risk exceeds USD 29.32/share. USD 1.75 permits under 0.05969 shares. USD 70 excludes whole shares. No fractional broker stop or trading authority. Executable size zero.
+
+Next earnings unconfirmed via Robinhood through January 22 and https://ir.spacex.com/events/default.aspx . Early close 13:00 ET.
+SpaceX attributed Ukraine Starlink and Starshield speed restrictions to contractual limits on drone use and reported lifting most restrictions. Contract and reputation risk, no quantified financial impact verified. https://apnews.com/article/5a5add1d3a101667fc9902d5eb0c78d6
