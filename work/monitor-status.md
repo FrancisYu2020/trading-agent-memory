@@ -978,3 +978,8 @@ SPCX 155.055 at 12:59:16.207 ET before 13:00 early close, bid/ask 155.06/155.07.
 SpaceX verified, 135 completed split-adjusted sessions from June 12 IPO through December 23. Close 154.91 above EMA20 145.0012 and EMA50 143.2964. Wilder ATR14 7.3731, ceiling 161.7433. Hypothetical stop below December 7 low 126.88, lower than ask minus two ATR (140.32). Risk exceeds USD 28.19/share. USD 1.75 permits under 0.06208 shares. USD 70 excludes whole shares. No fractional broker stop or trading authority. Executable size zero.
 
 Next earnings unconfirmed via Robinhood through January 22 and https://ir.spacex.com/events/default.aspx . No material update since Starlink contract report https://apnews.com/article/5a5add1d3a101667fc9902d5eb0c78d6 .
+
+## 2026-12-28 09:31:37 ET - Separate account order
+
+Newly observed non-agent RKLX market buy in a separate account, created December 24 at 21:42 ET. Recheck showed unconfirmed, quantity 2.209490 and zero filled. No action taken. Separate six SPCX shares at USD 135 average unchanged without visible active stock stop.
+BLOCKED. All five Robinhood reads verified after rediscovery across seven accounts including all stock pages. Monitoring equity, cash and unleveraged buying power USD 350 each, no positions or orders. SPCX 155.855 at 09:31:35.364 ET, bid/ask 155.87/155.96, December 24 official close 155.15. Below December 23 high 159.90. No matched opening volume confirmed. Observation only before 11:30. No SPCX trading authority or fractional broker stop.
