@@ -988,3 +988,9 @@ BLOCKED. All five Robinhood reads verified after rediscovery across seven accoun
 
 Robinhood now reports the non-agent RKLX market buy filled at 09:57:08 ET, 2.457296 shares at USD 7.7687 average (about USD 19.09). Final quantity differs from the unconfirmed 2.209490. No monitor order action.
 BLOCKED. All five Robinhood reads verified after rediscovery across seven accounts including all stock pages. Monitoring equity, cash and unleveraged buying power USD 350 each, no positions or orders. Separate six SPCX shares at USD 135 average unchanged without visible active stock stop. SPCX 153.465 at 10:02:09.779 ET, bid/ask 153.44/153.48. Opening half hour volume 7,506,896 vs 9,021,226.15 mean across 20 matched sessions (0.832x). Observation only before 11:30. No SPCX trading authority or fractional broker stop.
+
+## 2026-12-28 10:30:34 ET
+
+BLOCKED. All five Robinhood reads verified after rediscovery across seven accounts including all stock pages. Monitoring equity, cash and unleveraged buying power USD 350 each, no positions or orders. Separate six SPCX shares at USD 135 average unchanged without visible active stock stop. No additional fills or order action.
+
+SPCX 153.555 at 10:30:33.720 ET, bid/ask 153.54/153.57, below previous close 155.15. First hour volume 10,941,786 vs 14,086,080.55 mean for 20 preceding opening hours (0.777x). Observation only before 11:30. No SPCX trading authority or fractional broker stop.
