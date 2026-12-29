@@ -1114,3 +1114,11 @@ SPCX 157.2599 at 10:30:50.407 ET, bid/ask 157.21/157.28, December 28 official cl
 BLOCKED. All five Robinhood reads verified across seven accounts and all stock pages. Monitoring equity, cash and unleveraged buying power USD 350 each, no positions or orders. Separate six SPCX shares at USD 135 average unchanged without visible active stock stop. No new fills or order action.
 
 SPCX 157.45 at 11:00:12.624 ET, bid/ask 157.45/157.48, December 28 official close 154.47. Below December 23 high 159.89. Through 11:00 volume 16,031,140 vs 17,384,185.5 mean across 20 matched sessions (0.92x). Observation only before 11:30. No SPCX trading authority or fractional broker stop.
+
+## 2026-12-29 11:32:10 ET
+
+BLOCKED. Five Robinhood reads verified across seven accounts including all stock pages. Monitoring equity, cash and unleveraged buying power USD 350 each, no positions or orders. Separate six SPCX shares at USD 135 unchanged, no visible active stock stop. No new fills or order action.
+
+SPCX 157.59 at 11:32:10.280 ET, bid/ask 157.59/157.60. Robinhood fundamentals identify SpaceX. 137 completed split-adjusted daily bars from June 12 IPO through December 28. Close 154.47 > EMA20 146.7775 > EMA50 144.1812. Wilder ATR14 6.8152. Below prior 20-session high 159.90, chase ceiling 161.6038. Through 11:30 volume 18,464,972 vs 20 matched sessions averaging 20,312,460 (0.909x). Robinhood February 17 2027 after-close earnings estimate unverified, no issuer confirmation located. News review found December 27 TechRadar Starshield military control coverage, no verified new catalyst in reviewed results.
+
+At ask, technical stop below 143.9697 (two ATR below ask, lower than December 22 confirmed swing low 146.95). USD 1.75 risk permits under 0.1284 shares, exposure capped at USD 70. One share exceeds both limits. Executable size zero given failed breakout, unconfirmed earnings, absent authority and unresolved fractional protection.
