@@ -1122,3 +1122,11 @@ BLOCKED. Five Robinhood reads verified across seven accounts including all stock
 SPCX 157.59 at 11:32:10.280 ET, bid/ask 157.59/157.60. Robinhood fundamentals identify SpaceX. 137 completed split-adjusted daily bars from June 12 IPO through December 28. Close 154.47 > EMA20 146.7775 > EMA50 144.1812. Wilder ATR14 6.8152. Below prior 20-session high 159.90, chase ceiling 161.6038. Through 11:30 volume 18,464,972 vs 20 matched sessions averaging 20,312,460 (0.909x). Robinhood February 17 2027 after-close earnings estimate unverified, no issuer confirmation located. News review found December 27 TechRadar Starshield military control coverage, no verified new catalyst in reviewed results.
 
 At ask, technical stop below 143.9697 (two ATR below ask, lower than December 22 confirmed swing low 146.95). USD 1.75 risk permits under 0.1284 shares, exposure capped at USD 70. One share exceeds both limits. Executable size zero given failed breakout, unconfirmed earnings, absent authority and unresolved fractional protection.
+
+## 2026-12-29 12:01:49 ET
+
+BLOCKED. Five Robinhood reads verified across seven accounts including all stock pages. Monitoring equity, cash and unleveraged buying power USD 350 each, no positions or orders. Separate six SPCX shares at USD 135 unchanged, no visible active stock stop. No new fills or order action.
+
+SPCX 158.83 at 12:01:49.371 ET, bid/ask 158.81/158.85. Robinhood SpaceX fundamentals and 137 completed split-adjusted sessions from June 12 through December 28. Close 154.47 > EMA20 146.7775 > EMA50 144.1812. Wilder ATR14 6.8152. Below prior 20-session high 159.90, chase ceiling 161.6038. Through noon volume 22,196,773 vs 20 matched sessions averaging 22,525,815 (0.985x). February 17 2027 after-close earnings remain unverified. No new material catalyst confirmed in news search.
+
+At ask, stop below 145.2197 (two ATR below ask, lower than December 22 swing low 146.95). USD 1.75 risk permits under 0.1284 shares, exposure capped at USD 70. No whole share fits. Executable size zero given no breakout, unconfirmed earnings, absent authority and unresolved fractional protection.
