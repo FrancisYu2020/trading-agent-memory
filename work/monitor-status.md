@@ -1096,3 +1096,9 @@ Next earnings unconfirmed via Robinhood through January 26 and https://ir.spacex
 BLOCKED. All five Robinhood reads verified after rediscovery across seven accounts and all stock pages. Monitoring equity, cash and unleveraged buying power USD 350 each, no positions or orders. Separate six SPCX shares at USD 135 average unchanged without visible active stock stop. No new fills or order action.
 
 SPCX 154.55 at 09:31:32.696 ET, bid/ask 154.52/154.60, December 28 official close 154.47. No matched opening volume confirmed. Observation only before 11:30. No SPCX trading authority or fractional broker stop.
+
+## 2026-12-29 10:00:07 ET
+
+BLOCKED. All five Robinhood reads verified after rediscovery across seven accounts and all stock pages. Monitoring equity, cash and unleveraged buying power USD 350 each, no positions or orders. Separate six SPCX shares at USD 135 average unchanged without visible active stock stop. No new fills or order action.
+
+SPCX 153.78 at 10:00:06.490 ET, bid/ask 153.76/153.80, December 28 official close 154.47. Opening half-hour volume 4,282,499 vs 9,035,088 mean across 20 matched sessions (0.47x). Observation only before 11:30. No SPCX trading authority or fractional broker stop.
