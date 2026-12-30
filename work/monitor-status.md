@@ -1204,3 +1204,9 @@ SPCX 154.32 at 10:00:06.582 ET, bid/ask 154.31/154.35. December 29 official clos
 BLOCKED. Five Robinhood reads verified across seven accounts including all stock pages. Monitoring equity, cash and unleveraged buying power USD 350 each, no positions or orders. Separate six SPCX shares at USD 135 unchanged, no visible active stock stop. No new fills or order action.
 
 SPCX 153.43 at 10:30:33.756 ET, bid/ask 153.42/153.44. December 29 official close 154.50. Opening hour volume 7,816,487 vs 13,876,175.05 mean across 20 matched sessions (0.563x). Observation only before 11:30. No SPCX order authority and fractional broker stop unresolved.
+
+## 2026-12-30 11:02:26 ET
+
+BLOCKED. Five Robinhood reads verified across seven accounts including all stock pages. Monitoring equity, cash and unleveraged buying power USD 350 each, no positions or orders. Separate six SPCX shares at USD 135 unchanged, no visible active stock stop. No new fills or order action.
+
+SPCX 149.89 at 11:02:25.311 ET, bid/ask 149.88/149.90. Down 2.98% from December 29 official close 154.50, still above December 22 swing low 146.95. Through 11:00 volume 15,666,864 vs 17,328,814.2 mean across 20 matched sessions (0.904x). Observation only before 11:30. No SPCX order authority and fractional broker stop unresolved.
