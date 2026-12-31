@@ -1306,3 +1306,11 @@ SPCX 150.55 at 10:32:14.352 ET, bid/ask 150.55/150.58. December 30 official clos
 BLOCKED. Five Robinhood reads verified across seven accounts including all stock pages. Monitoring equity, cash and unleveraged buying power USD 350 each, no positions or orders. Separate six SPCX shares at USD 135 unchanged, no visible active stock stop. No new fills or order action.
 
 SPCX 149.8965 at 11:00:03.213 ET, bid/ask 149.88/149.90. December 30 official close 151.00. Through 11:00 volume 9,346,642 vs 17,471,924.15 mean across 20 matched sessions (0.535x). Previously recorded QLD fill unchanged. Observation only before 11:30. No SPCX order authority and fractional broker stop unresolved.
+
+## 2026-12-31 11:30:49 ET
+
+BLOCKED. Five Robinhood reads verified across seven accounts including all stock pages. Monitoring equity, cash and unleveraged buying power USD 350 each, no positions or orders. Separate six SPCX shares at USD 135 unchanged, no visible active stock stop. No new fills or order action.
+
+SPCX 148.8217 at 11:30:45.445 ET, bid/ask 148.82/148.85. Robinhood confirmed SpaceX. 139 completed split-adjusted sessions June 12 through December 30. Close 151.00 > EMA20 147.8450 > EMA50 144.8374. Wilder ATR14 6.7878. Below prior 20-session high 159.90, chase ceiling 161.5970. Through 11:30 volume 11,744,937 vs 20 matched sessions averaging 20,429,879.3 (0.575x). February 17 2027 after-close earnings estimate unverified. Yahoo Finance mentioned uncertainty around Anthropic compute arrangements. No contract change independently confirmed.
+
+At ask, hypothetical stop below 135.2744 (two ATR below ask, lower than December 22 swing low 146.95). USD 1.75 risk permits under 0.129 shares, exposure capped at USD 70. No whole share fits. Executable size zero given no breakout, unconfirmed earnings, absent authority and unresolved fractional protection.
